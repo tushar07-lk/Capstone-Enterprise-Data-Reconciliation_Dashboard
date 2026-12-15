@@ -36,12 +36,3 @@ This repository covers three main phases of a data analytics pipeline:
 2. **Share of Purchases by Gender** (Pie Chart)
 3. **Top 3 Customers by Total Spending** (Seaborn Bar Chart)
 4. **Chronological Purchase Trend** (Line Chart)[cite: 4]
-
----
-
-## How to Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
