@@ -17,7 +17,7 @@ This repository covers three main phases of a data analytics pipeline:
 
 * **Language:** Python 3.x
 * **Libraries:** `NumPy`, `Pandas`, `Matplotlib`, `Seaborn`
-* **Environment:** Jupyter Notebook / Google Colab
+* **Environment:** Jupyter Notebook / Vs Code
 
 ---
 
